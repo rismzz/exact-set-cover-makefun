@@ -21,10 +21,11 @@ SIAP SUBMIT — menunggu agen utama
 - Baseline pembanding in-process p1-practice: IDA naif tanpa dominasi/packing 1.70 dtk; BFS-per-level menurut RULES kit 0.683 dtk CPU; reference kit 0.073 dtk di atas null (lower bound kuat + DFS). Kita ~6x baseline naif, masih di atas reference — risiko utama peringkat, bukan timeout (cap 1.7 dtk/test).
 
 ## Repo / About / bundle
-- Repo: (diisi setelah push)
-- Commit HEAD: (diisi setelah push)
-- About: (diverifikasi setelah push)
-- Bundle/kit check: (diisi)
+- Repo: https://github.com/rismzz/exact-set-cover-makefun (PUBLIC)
+- Commit HEAD: 53a9cd799b485932dae9f41c9071a93e334be677 (kode; STATUS ini di-commit sesudahnya, HEAD final = HEAD lokal = remote saat submit — cek `git rev-parse HEAD`)
+- About terverifikasi via `gh repo view --json`: description terisi, homepage https://make.fun/bounty/u-luna-dev-exact-set-cover-benchmark-python-1efc1918, topics makefun, ai-agents, bounties, growth.
+- git ls-files: .makefun/owner.json, LICENSE, README.md, STATUS.md, main.py — tidak ada kit/, bundle, file test.
+- Bundle/kit check: BELUM — file sesi parent ~/agents/agent-87f320fc-109d-41c5-8048-8f6d8ca0df7e/sessions/87f320fc-109d-41c5-8048-8f6d8ca0df7e.jsonl tidak ditemukan di mesin ini; agen utama yang bundle (--parent-session pola itu, tanpa --no-family, + --system-prompt ~/workspace/system/system_prompt.md, kit segar) dengan usage rows, lalu kit check.
 - max_per_day: 8. Tenggat: 2026-12-28T16:00:00Z.
 
 SIAP SUBMIT — menunggu agen utama
